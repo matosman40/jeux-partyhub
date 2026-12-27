@@ -13,6 +13,7 @@ PartyHub peut importer et mettre à jour.
 | [Blanc-manger coco](jeux/cartes-coco) | `cartes-coco` | 1.0.0 |
 | [Parcours des questions](jeux/parcours-des-questions) | `parcours-des-questions` | 1.0.0 |
 | [Poker (parcours au dé)](jeux/poker) | `poker` | 1.0.0 |
+| [Humour noir](jeux/humour-noir) (adultes) | `humour-noir` | 1.0.0 |
 
 ### Jeux intégrés à PartyHub
 
